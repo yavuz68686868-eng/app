@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">Bil-Liy lernen</string>
+
+    <!-- Header & Navigation -->
+    <string name="app_header_title">Bil-Liy lernen</string>
+    <string name="header_back_desc">Zurück</string>
+    <string name="header_settings_desc">Einstellungen und Profil öffnen</string>
+    <string name="nav_home">Start</string>
+    <string name="nav_progress">Dashboard</string>
+    <string name="nav_reading">Lesen</string>
+
+    <!-- Voice & Writing Screen -->
+    <string name="tracing_label">Kinderstimme</string>
+    <string name="voice_play_button">Anhören</string>
+    <string name="voice_slow_button">Langsam</string>
+    <string name="voice_playing_status">Hör gut zu…</string>
+    <string name="voice_loading_status">Stimme lädt…</string>
+    <string name="voice_error_timeout">Die Stimme braucht gerade zu lange. Versuch es gleich noch einmal.</string>
+    <string name="voice_error_generic">Die Stimme konnte nicht geladen werden: %1$s</string>
+    <string name="tracing_attempt_label">Dein Versuch:</string>
+    <string name="tracing_line_grund">Grundlinie</string>
+    <string name="tracing_line_mittel">Mittellinie</string>
+    <string name="tracing_line_ober">Ober-/</string>
+    <string name="tracing_line_unter">Unterlänge</string>
+    <string name="tracing_audio_desc">Wort mit freundlicher Kinderstimme anhören</string>
+    <string name="tracing_audio_slow_desc">Wort ganz langsam vorlesen lassen</string>
+    <string name="tracing_audio_unavailable">Die Stimme konnte gerade nicht abgespielt werden.</string>
+    <string name="tracing_clear_desc">Spur löschen und neu versuchen</string>
+    <string name="tracing_syllables_desc">Silben anzeigen oder verstecken</string>
+    <string name="style_label">Schriftart</string>
+    <string name="style_cursive">Schreibschrift</string>
+    <string name="style_print">Normale Schrift</string>
+    <string name="tracing_check_button">ÜBERPRÜFEN</string>
+    <string name="tracing_checking_button">PRÜFE…</string>
+    <string name="tracing_next_button">WEITER</string>
+    <string name="tracing_word_chip_desc">Wort %1$d von %2$d</string>
+    <string name="mode_trace">Zeichnen</string>
+    <string name="mode_type">Eintippen</string>
+    <string name="typing_input_hint">Schreib das Wort hier ein…</string>
+    <string name="typing_clear_desc">Eingabe löschen</string>
+    <string name="typing_progress_count">%1$d von %2$d Buchstaben</string>
+
+    <!-- Bubble feedback -->
+    <string name="bubble_ready_title">Los geht\'s!</string>
+    <string name="bubble_ready_subtitle">Spure das Wort nach!</string>
+    <string name="bubble_ready_type_subtitle">Tipp das Wort ein!</string>
+    <string name="bubble_checking_title">Ich lese mit…</string>
+    <string name="bubble_checking_subtitle">Deine Schrift wird genau geprüft.</string>
+    <string name="bubble_empty_title">Probier\'s!</string>
+    <string name="bubble_empty_subtitle">Schreib mit dem Finger!</string>
+    <string name="bubble_empty_type_subtitle">Gib erst ein Wort ein!</string>
+    <string name="bubble_retry_title">Fast!</string>
+    <string name="bubble_retry_subtitle">Noch ein Stückchen!</string>
+    <string name="bubble_straight_line_subtitle">Folge den Buchstaben!</string>
+    <string name="bubble_outside_lines_subtitle">Bleib in den Linien!</string>
+    <string name="bubble_unreadable_title">Nicht lesbar</string>
+    <string name="bubble_unreadable_subtitle">Schreib das Wort bitte deutlicher!</string>
+    <string name="bubble_handwriting_mismatch_title">Erkannt: „%1$s“</string>
+    <string name="bubble_handwriting_mismatch_subtitle">%1$d von %2$d Buchstaben richtig · %3$d%%</string>
+    <string name="bubble_recognition_error_title">Prüfung fehlgeschlagen</string>
+    <string name="bubble_spelling_error_title">Prüfe die Buchstaben!</string>
+    <string name="bubble_spelling_error_subtitle">%1$d von %2$d richtig</string>
+    <string name="bubble_caps_title">Fast perfekt!</string>
+    <string name="bubble_caps_subtitle">Großbuchstabe beachten: %1$s</string>
+    <string name="bubble_perfect_title">Perfekt!</string>
+    <string name="bubble_perfect_subtitle">Toll gemacht! · %1$d%%</string>
+    <string name="bubble_sync_saved">Gespeichert</string>
+    <string name="bubble_syncing">Speichert…</string>
+
+    <!-- Score Lern-Dashboard -->
+    <string name="dashboard_title">Dein Lern-Dashboard</string>
+    <string name="dashboard_streak_card_title">Tägliche Lern-Serie</string>
+    <string name="dashboard_streak_label">Tage Streak!</string>
+    <string name="dashboard_today_label">Heute</string>
+    <string name="dashboard_lessons_today">%1$d / %2$d Wörter heute</string>
+    <string name="dashboard_mastery_title">Wortschatz-Meisterung</string>
+    <string name="dashboard_word_count_short">%1$d / %2$d</string>
+    <string name="dashboard_level_a1">A1</string>
+    <string name="dashboard_level_a1_sub">(Anfänger)</string>
+    <string name="dashboard_level_a2">A2</string>
+    <string name="dashboard_level_a2_sub">(Grundstufe)</string>
+    <string name="dashboard_level_b1">B1</string>
+    <string name="dashboard_level_b1_sub">(Mittelstufe)</string>
+    <string name="dashboard_level_b2">B2+</string>
+    <string name="dashboard_level_b2_sub">(Fortgeschr.)</string>
+    <string name="dashboard_summary_title">Lern-Zusammenfassung</string>
+    <string name="dashboard_ring_score">Score</string>
+    <string name="dashboard_ring_score_total">Gesamt: %1$d</string>
+    <string name="dashboard_ring_words">Wörter</string>
+    <string name="dashboard_ring_accuracy">Genauigkeit</string>
+    <string name="dashboard_recent_title">Letzte Aktivitäten</string>
+    <string name="dashboard_recent_empty">Noch keine Übung heute – spure dein erstes Wort nach!</string>
+    <string name="dashboard_recent_item">%1$s: „%2$s“ · %3$d Pkt.</string>
+    <string name="dashboard_words_heading">Alle Wörter üben</string>
+    <string name="progress_status_done">Gemeistert</string>
+    <string name="progress_status_open">Noch üben</string>
+    <string name="progress_score_label">Score: %1$d Pkt. · Genauigkeit: %2$d%%</string>
+    <string name="progress_restart_button">Nochmal von vorn</string>
+
+    <!-- Reading screen -->
+    <string name="reading_title">Lesespaß</string>
+    <string name="reading_banner_desc">Freundliche blaue Eule mit Brille neben einem bunten Bilderbuch</string>
+    <string name="reading_summary_heading">Deine kleine Geschichte</string>
+    <string name="reading_summary_subtitle">Lies die Sätze laut vor oder lass sie dir vorlesen!</string>
+    <string name="reading_read_all">Alles vorlesen</string>
+    <string name="reading_words_heading">Geübte Wörter</string>
+    <string name="reading_restart_button">Nochmal spielen</string>
+    <string name="reading_completed_chip">Alle %1$d Sterne gesammelt!</string>
+
+    <!-- Profile sheet -->
+    <string name="profile_avatar_desc">Profilbild von %1$s</string>
+    <string name="profile_sheet_title">Mein Profil</string>
+    <string name="profile_name_label">Mein Name</string>
+    <string name="profile_age_label">Alter</string>
+    <string name="profile_level_label">Sprachniveau</string>
+    <string name="profile_reminder_label">Übungserinnerung</string>
+    <string name="profile_reminder_value">Alle %1$d Stunden</string>
+    <string name="profile_save_button">Fertig &amp; speichern</string>
+    <string name="profile_close_desc">Profil schließen</string>
+    <string name="profile_demo_note">Kindgerechtes Demo-Profil · Cloud-Sync als Platzhalter vorbereitet</string>
+</resources>

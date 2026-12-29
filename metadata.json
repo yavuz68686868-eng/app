@@ -1,0 +1,6 @@
+{
+  "name": "Bil-Liy lernen",
+  "description": "Kinderfreundliche Schreibschrift- und Nachspur-App mit Sprachausgabe, Fortschritt und Lesespaß.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
